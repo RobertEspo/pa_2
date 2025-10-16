@@ -1,0 +1,98 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 13.707664399092971 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 13.707664399092971 
+        intervals: size = 21 
+        intervals [1]:
+            xmin = 0 
+            xmax = 1.2618246041846781 
+            text = "" 
+        intervals [2]:
+            xmin = 1.2618246041846781 
+            xmax = 1.8808660354055424 
+            text = "pinto_1" 
+        intervals [3]:
+            xmin = 1.8808660354055424 
+            xmax = 2.508970944429647 
+            text = "" 
+        intervals [4]:
+            xmin = 2.508970944429647 
+            xmax = 3.077679469099213 
+            text = "pinto_2" 
+        intervals [5]:
+            xmin = 3.077679469099213 
+            xmax = 4.13910368678126 
+            text = "" 
+        intervals [6]:
+            xmin = 4.13910368678126 
+            xmax = 4.65063058696469 
+            text = "testo_1" 
+        intervals [7]:
+            xmin = 4.65063058696469 
+            xmax = 5.089023030060969 
+            text = "" 
+        intervals [8]:
+            xmin = 5.089023030060969 
+            xmax = 5.62346695183281 
+            text = "testo_2" 
+        intervals [9]:
+            xmin = 5.62346695183281 
+            xmax = 6.69427518935648 
+            text = "" 
+        intervals [10]:
+            xmin = 6.69427518935648 
+            xmax = 7.254667800453515 
+            text = "capo_1" 
+        intervals [11]:
+            xmin = 7.254667800453515 
+            xmax = 7.6055461194115646 
+            text = "" 
+        intervals [12]:
+            xmin = 7.6055461194115646 
+            xmax = 8.122753944577964 
+            text = "capo_2" 
+        intervals [13]:
+            xmin = 8.122753944577964 
+            xmax = 9.068968487086785 
+            text = "" 
+        intervals [14]:
+            xmin = 9.068968487086785 
+            xmax = 9.566131519274375 
+            text = "quemo_1" 
+        intervals [15]:
+            xmin = 9.566131519274375 
+            xmax = 9.982682983900744 
+            text = "" 
+        intervals [16]:
+            xmin = 9.982682983900744 
+            xmax = 10.48897068869274 
+            text = "quemo_2" 
+        intervals [17]:
+            xmin = 10.48897068869274 
+            xmax = 11.469877543577702 
+            text = "" 
+        intervals [18]:
+            xmin = 11.469877543577702 
+            xmax = 12.04506830878518 
+            text = "pujo_1" 
+        intervals [19]:
+            xmin = 12.04506830878518 
+            xmax = 12.428528818923496 
+            text = "" 
+        intervals [20]:
+            xmin = 12.428528818923496 
+            xmax = 12.968585892383688 
+            text = "pujo_2" 
+        intervals [21]:
+            xmin = 12.968585892383688 
+            xmax = 13.707664399092971 
+            text = "" 

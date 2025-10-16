@@ -1,0 +1,35 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 0.5951927437641723 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "first_vowel" 
+        xmin = 0 
+        xmax = 0.5951927437641723 
+        intervals: size = 3 
+        intervals [1]:
+            xmin = 0 
+            xmax = 0.03936564507747543 
+            text = "" 
+        intervals [2]:
+            xmin = 0.03936564507747543 
+            xmax = 0.18979131117724865 
+            text = "" 
+        intervals [3]:
+            xmin = 0.18979131117724865 
+            xmax = 0.5951927437641723 
+            text = "" 
+    item [2]:
+        class = "TextTier" 
+        name = "mid_point" 
+        xmin = 0 
+        xmax = 0.5951927437641723 
+        points: size = 1 
+        points [1]:
+            number = 0.1117928176440329 
+            mark = "" 
